@@ -1,9 +1,8 @@
 # Summary
 
-* [Introduction](Home.md)
+* [Introduction](Home)
 
 ## Instalation
 
-* [Easy install \(Ubuntu\)](instalation.md)
-  * [Configuring](instalation/configuring.md)
-
+* [Easy install \(Ubuntu\)](instalation)
+  * [Configuring](instalation/configuring)
