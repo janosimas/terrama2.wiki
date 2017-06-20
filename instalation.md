@@ -4,6 +4,7 @@
 
 [Configuring](#configuring)
 
+## TerraMA2 code
 
 Clone [TerraMA2](https://github.com/TerraMA2/terrama2.git) or download the latest [release](https://github.com/TerraMA2/terrama2/releases) to your `TERRAMA2-SRC` folder
 
