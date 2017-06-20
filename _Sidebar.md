@@ -6,4 +6,3 @@
 
 * [Easy install \(Ubuntu\)](instalation.md)
 
-  * [Test](instalation.md)
