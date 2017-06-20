@@ -12,7 +12,11 @@
 - [Configuring](#configuring)
   - [PostgreSQL](#postgresql)
   - [TerraMA2 configure file](#terrama2-configure-file)
-- [Web application](#Web application)
+- [Web application](#web-application)
+  - [Web components](#web-components)
+  - [Administration interface](#administration-interface)
+  - [Web monitor](#web-monitor)
+- [Executing](#executing)
 
 ## TerraMA2 code
 
