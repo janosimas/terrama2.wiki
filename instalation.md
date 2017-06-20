@@ -1,6 +1,6 @@
 # How to install in a Ubuntu system
 
-Clone [TerraMA2](https://github.com/TerraMA2/terrama2.git) or download the latest [release](https://github.com/TerraMA2/terrama2/releases) to your `terrama2-src` folder
+Clone [TerraMA2](https://github.com/TerraMA2/terrama2.git) or download the latest [release](https://github.com/TerraMA2/terrama2/releases) to your `TERRAMA2-SRC` folder
 
 ## Dependencies
 
@@ -14,9 +14,9 @@ Clone [TerraMA2](https://github.com/TerraMA2/terrama2.git) or download the lates
   It will install the Terralib and it's dependencies to `/opt/terralib`.
 
 ### VMime
-  Download [VMime 0.9.2](https://github.com/kisli/vmime/archive/v0.9.2.tar.gz) to `terrama2-src/packages/debian-package/` and run the commands:
+  Download [VMime 0.9.2](https://github.com/kisli/vmime/archive/v0.9.2.tar.gz) to `TERRAMA2-SRC/packages/debian-package/` and run the commands:
   ```bash
-  cd ...terrama2-src/packages/debian-package/
+  cd TERRAMA2-SRC/packages/debian-package/
   ./deb-vmime.sh
   sudo dpkg -i terrama2-vmime_1.0.0_amd64.deb
   sudo apt install -f
@@ -49,9 +49,10 @@ ToDo
 
 ## Compiling
 
-To compile the **TerraMA2** create a `terrama2-build` folder and execute the commands:
+To compile the **TerraMA2** create a `TERRAMA2-BUILD` folder and execute the commands:
 ```bash
-cmake -G "Unix Makefiles" -DCMAKE_BUILD_TYPE:STRING="Release" -DCMAKE_INSTALL_PREFIX:PATH="/opt/terrama2/4.0.0/" -DCMAKE_PREFIX_PATH:PATH="/opt/terralib/5.2.1/;/opt/terralib/5.2.1/3rdparty" ...terrama2-src/build/cmake
+cd TERRAMA2-BUILD
+cmake -G "Unix Makefiles" -DCMAKE_BUILD_TYPE:STRING="Release" -DCMAKE_INSTALL_PREFIX:PATH="/opt/terrama2/4.0.0/" -DCMAKE_PREFIX_PATH:PATH="/opt/terralib/5.2.1/;/opt/terralib/5.2.1/3rdparty" TERRAMA2-SRC/build/cmake
 make -j 4
 sudo make install
 ```
@@ -67,7 +68,7 @@ ALTER USER postgres WITH PASSWORD '<password>';
 ```
 
 ### TerraMA2 configure file
-In the file `...terrama2-src/webapp/config/config.terrama2` you should set:
+In the file `TERRAMA2-SRC/webapp/config/config.terrama2` you should set:
   - The `postgres` user and password.
   - The `defaultFilePath` of the data folder.
 
@@ -81,7 +82,7 @@ sudo npm install -g grunt
 ### Web components
 Intal the dependencies of some of the web components with the commands:
 ```bash
-...terrama2-src/webcomponents
+TERRAMA2-SRC/webcomponents
 npm install
 grunt
 ```
@@ -89,7 +90,7 @@ grunt
 ### Administration interface
 To install the dependencies of the administration interface:
 ```bash
-cd ...terrama2-src/webapp
+cd TERRAMA2-SRC/webapp
 npm install
 bower install
 grunt
@@ -98,7 +99,19 @@ grunt
 ### Web monitor
 To install the dependencies of the web monitor:
 ```bash
-cd ...terrama2-src/webmonitor
+cd TERRAMA2-SRC/webmonitor
 npm install
 bower install
 ```
+
+## Executing
+
+To execute the administration interface:
+```bash
+cd TERRAMA2-SRC/webapp
+npm start
+```
+
+by default you can access at `localhost:36000` with:
+- **User** : admin
+- **Password** : admin
