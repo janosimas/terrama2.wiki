@@ -1,8 +1,18 @@
 # How to install in a Ubuntu system
 
 ## Summary
-
-[Configuring](#configuring)
+- [TerraMA2 code](#terrama2-code)
+- [Dependencies](#dependencies)
+  - [Terralib](#terralib)
+  - [VMime](#vmime)
+  - [NodeJs](#nodejs)
+  - [Other dependencies](#other-dependencies)
+  - [GMock](#gmock)
+- [Compiling](#compiling)
+- [Configuring](#configuring)
+  - [PostgreSQL](#postgresql)
+  - [TerraMA2 configure file](#terrama2-configure-file)
+- [Web application](#Web application)
 
 ## TerraMA2 code
 
@@ -36,7 +46,7 @@ Clone [TerraMA2](https://github.com/TerraMA2/terrama2.git) or download the lates
   sudo apt-get install -y nodejs
   ```
 
-### Apt dependencies
+### Other dependencies
   Most dependencies can be installed from the **Ubuntu** repositories with the command:
 
   - **Ubuntu 14.04**
@@ -65,7 +75,7 @@ sudo make install
 
 ## Configuring
 
-### Postgres
+### PostgreSQL
 Configure the `postgres` password with the commands:
 ```sql
 sudo -u postgres psql
