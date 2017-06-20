@@ -1,5 +1,6 @@
 {
     "structure": {
-        "readme": "Home.md"
+        "readme": "Home.md",
+        "summary": "_Sidebar.md"
     }
 }
