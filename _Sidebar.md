@@ -5,4 +5,4 @@
 ## Instalation
 
 * [Easy install \(Ubuntu\)](instalation)
-  * [Configuring](instalation/configuring)
+  * [Configuring](configuring)
